@@ -1,0 +1,11 @@
+{
+ "checked_at": "2026-12-12T21:31+09:00",
+ "elevators": [],
+ "ok": false,
+ "error": "TypeError",
+ "source": {
+  "name": "서울교통공사_교통약자이용정보 (엘리베이터 가동현황)",
+  "url": "https://www.data.go.kr/data/15143843/openapi.do"
+ },
+ "not_covered": "9호선 올림픽공원·한성백제역 엘리베이터는 실시간 가동현황이 공개되지 않아요"
+}
